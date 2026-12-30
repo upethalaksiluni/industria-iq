@@ -1,3 +1,5 @@
+![INDUSTRIA IQ - Industrial Intelligence and Geospatial Decision Platform, synthetic public demo](INDUSTRIA_IQ_README_COVER.png)
+
 # INDUSTRIA IQ — synthetic demonstration
 
 A separate, dependency-free static demonstration of industrial intelligence concepts. Every record, association and abstract site is generated specifically for the demonstration. This repository is **not** the original restricted application, its private datasets, native Power BI and QGIS files, or a certified production release.
@@ -18,6 +20,6 @@ A separate, dependency-free static demonstration of industrial intelligence conc
 - JSON reports explicitly identify synthetic data; no APIs, sign-in, database, analytics tracking, packages, or third-party network calls are needed.
 
 ## Publication readiness
-Prepared for the owner's review only. No remote repository, commit, push, hosting or license grant performed. Before publication, review every file, explicitly select a license, and approve the intended audience. Do not add real data, private source code, native reports, screenshots, logs, credentials or coursework-derived outputs. The .gitignore is defense in depth, not an assurance against disclosure.
+Published standalone synthetic portfolio demonstration. Website deployment and live-host verification are separate release steps. No additional software license is granted by this update. Do not add real data, private source code, native reports, screenshots, logs, credentials or coursework-derived outputs. The .gitignore is defense in depth, not an assurance against disclosure.
 
 The original project remains restricted, and this separate demo does not certify its unfinished full-scope requirements.
