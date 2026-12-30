@@ -23,3 +23,11 @@ A separate, dependency-free static demonstration of industrial intelligence conc
 Published standalone synthetic portfolio demonstration. Website deployment and live-host verification are separate release steps. No additional software license is granted by this update. Do not add real data, private source code, native reports, screenshots, logs, credentials or coursework-derived outputs. The .gitignore is defense in depth, not an assurance against disclosure.
 
 The original project remains restricted, and this separate demo does not certify its unfinished full-scope requirements.
+
+## Engineering evidence and portfolio
+
+[Full UI screenshot gallery](evidence/README.md) · [Engineering case study](evidence/ENGINEERING_CASE_STUDY.md) · [Architecture](evidence/ARCHITECTURE.md) · [Validation summary](evidence/VALIDATION_SUMMARY.md)
+
+![Synthetic executive overview](evidence/screenshots/desktop-dark-executive.png)
+
+All screenshots depict generated data only. Private engineering metrics are aggregate counts; original data remains restricted.

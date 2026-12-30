@@ -1,0 +1,264 @@
+{
+  "browser": "Chromium 159.0.8154.113",
+  "captured_utc": "2026-12-30T21:56:32.159468+00:00",
+  "external_requests_blocked": 0,
+  "interaction_checks": [
+    "Manufacturing department filter",
+    "Zero-weight validation",
+    "Synthetic MCDA weights and exclusion",
+    "Data Explorer empty search",
+    "Synthetic download: production",
+    "Synthetic download: operations",
+    "Synthetic download: statistics",
+    "Synthetic download: network",
+    "Synthetic download: spatial",
+    "Synthetic download: strategy",
+    "Synthetic download: quality"
+  ],
+  "node_regression_tests_passed": 6,
+  "page_errors": 0,
+  "route_viewport_theme_cases": 32,
+  "routes": [
+    {
+      "height": 900,
+      "mode": "desktop-dark",
+      "route": "executive",
+      "width": 1440
+    },
+    {
+      "height": 900,
+      "mode": "desktop-dark",
+      "route": "manufacturing",
+      "width": 1440
+    },
+    {
+      "height": 900,
+      "mode": "desktop-dark",
+      "route": "geospatial",
+      "width": 1440
+    },
+    {
+      "height": 900,
+      "mode": "desktop-dark",
+      "route": "network",
+      "width": 1440
+    },
+    {
+      "height": 900,
+      "mode": "desktop-dark",
+      "route": "statistics",
+      "width": 1440
+    },
+    {
+      "height": 900,
+      "mode": "desktop-dark",
+      "route": "strategy",
+      "width": 1440
+    },
+    {
+      "height": 900,
+      "mode": "desktop-dark",
+      "route": "data",
+      "width": 1440
+    },
+    {
+      "height": 900,
+      "mode": "desktop-dark",
+      "route": "reports",
+      "width": 1440
+    },
+    {
+      "height": 900,
+      "mode": "desktop-light",
+      "route": "executive",
+      "width": 1440
+    },
+    {
+      "height": 900,
+      "mode": "desktop-light",
+      "route": "manufacturing",
+      "width": 1440
+    },
+    {
+      "height": 900,
+      "mode": "desktop-light",
+      "route": "geospatial",
+      "width": 1440
+    },
+    {
+      "height": 900,
+      "mode": "desktop-light",
+      "route": "network",
+      "width": 1440
+    },
+    {
+      "height": 900,
+      "mode": "desktop-light",
+      "route": "statistics",
+      "width": 1440
+    },
+    {
+      "height": 900,
+      "mode": "desktop-light",
+      "route": "strategy",
+      "width": 1440
+    },
+    {
+      "height": 900,
+      "mode": "desktop-light",
+      "route": "data",
+      "width": 1440
+    },
+    {
+      "height": 900,
+      "mode": "desktop-light",
+      "route": "reports",
+      "width": 1440
+    },
+    {
+      "height": 844,
+      "mode": "mobile-dark",
+      "route": "executive",
+      "width": 390
+    },
+    {
+      "height": 844,
+      "mode": "mobile-dark",
+      "route": "manufacturing",
+      "width": 390
+    },
+    {
+      "height": 844,
+      "mode": "mobile-dark",
+      "route": "geospatial",
+      "width": 390
+    },
+    {
+      "height": 844,
+      "mode": "mobile-dark",
+      "route": "network",
+      "width": 390
+    },
+    {
+      "height": 844,
+      "mode": "mobile-dark",
+      "route": "statistics",
+      "width": 390
+    },
+    {
+      "height": 844,
+      "mode": "mobile-dark",
+      "route": "strategy",
+      "width": 390
+    },
+    {
+      "height": 844,
+      "mode": "mobile-dark",
+      "route": "data",
+      "width": 390
+    },
+    {
+      "height": 844,
+      "mode": "mobile-dark",
+      "route": "reports",
+      "width": 390
+    },
+    {
+      "height": 844,
+      "mode": "mobile-light",
+      "route": "executive",
+      "width": 390
+    },
+    {
+      "height": 844,
+      "mode": "mobile-light",
+      "route": "manufacturing",
+      "width": 390
+    },
+    {
+      "height": 844,
+      "mode": "mobile-light",
+      "route": "geospatial",
+      "width": 390
+    },
+    {
+      "height": 844,
+      "mode": "mobile-light",
+      "route": "network",
+      "width": 390
+    },
+    {
+      "height": 844,
+      "mode": "mobile-light",
+      "route": "statistics",
+      "width": 390
+    },
+    {
+      "height": 844,
+      "mode": "mobile-light",
+      "route": "strategy",
+      "width": 390
+    },
+    {
+      "height": 844,
+      "mode": "mobile-light",
+      "route": "data",
+      "width": 390
+    },
+    {
+      "height": 844,
+      "mode": "mobile-light",
+      "route": "reports",
+      "width": 390
+    }
+  ],
+  "runtime_files": {
+    "analytics.js": "E04ABCFCD3DD0ED26A5CC1711498D0BB44FF0FD35FFA1FADFFEFC7E3361277C8",
+    "analytics.test.js": "DF2BABEA8C351A601B85A5E98C3BF5F3A7F67B131F2F16CE9DBD902C24418525",
+    "app.css": "1ADF76F63720B0880B8224131F5CC5AA71327B0D39BD47618383EC77EAA7BD2D",
+    "app.js": "A9EC4EAA529ADDA0CC9F083AD5509D7B96774F9CD57F93EE13FB08A5538F7C0F",
+    "favicon.ico": "0447BB31595D98E4B296E160C0ADB71253FD43FCA9CD2FBE99FA3B8056286D56",
+    "index.html": "9181E1FFFB7A9FA7F83CD71888D5F2729D5721D63BF4A0C7422A708D5CFD1723",
+    "package.json": "D521F74B018BB80AF898F1BC8DEA547E5C4BBFBE63C7B56E933CEF620909729C",
+    "routes.test.js": "82BA4F0D539C6C3447C39C417051111EABAEFBEC0933A3E82A89DCC9215BAA08"
+  },
+  "scope": "Local browser rendering of the verified synthetic public release source; not hosted-site certification.",
+  "screenshots": {
+    "desktop-dark-data.png": "09945088F1A0AC5D8A92FD76C977C03009F0C93553F2CF3E3A532CB2D2635B7B",
+    "desktop-dark-executive.png": "66B2D168C2CB2CA1470531AFE927B526379BFBD26CA26E323C6D575BB47B6898",
+    "desktop-dark-geospatial.png": "7E7F800F0B2104964348721DD4344DF7BEBDCFB4243DED3CE7B4505DB2ED081C",
+    "desktop-dark-manufacturing.png": "F26C4B9DF6606181BCBEF0BDCA0036DF4B446C4B6429DBEC93D64201C3500DEB",
+    "desktop-dark-network.png": "C6AB388C45DDB8A58F5368E74640AB8E3C1B4A969622A186BDAEC886445617AA",
+    "desktop-dark-reports.png": "6822BF979887F48955BD5DD7ADBBAD18582A51AE14875E53787538C6AD9AF4D1",
+    "desktop-dark-statistics.png": "86E839522C2B3365BA94B4511697C4A1DC496DC1F188EB77069BED8118529775",
+    "desktop-dark-strategy.png": "9ED2F70443E1C658C1B44BDC71603570689BC37BA5C0EA921D3083599ED16E5C",
+    "desktop-light-data.png": "5BB2342422D75D74108252CC7D39DF6067D137FB0BDACADF7322AD0BA925C995",
+    "desktop-light-executive.png": "F6D20EEA5A666E2C7F30173BD02D289605FA25C31133BA5B27E58001C258E668",
+    "desktop-light-geospatial.png": "13E5B3E98FFDC3297400D7B00A77EC54F04CCC3D5531EDDE17D3DB53B2A597E5",
+    "desktop-light-manufacturing.png": "055F76DCA3652F4689F2906E9576AEFA93A26E69F6599CD2D4DA722F3024485A",
+    "desktop-light-network.png": "30FF0D32B4F217BB1431AFBD7348970F4DFA9E81D18FCB12DE56DD68F1CFFE73",
+    "desktop-light-reports.png": "77316AD3FB9A450FB11C7A621FCBCFFE1154820531C5491EDDC98790D8DB4E76",
+    "desktop-light-statistics.png": "3A6D615830D051A9D7B339C6F19F00A84BFE5C3EDB409E4D2818A6EB3E9BCE24",
+    "desktop-light-strategy.png": "96AE53DD2D141C34B27DE7F615D31F2FF9CA345C1C7C22C7CBCA079DD64DBEF7",
+    "interaction-manufacturing-filter.png": "891C2836AAD0A5FA76E250647D823A3C053CB63753B651951EF2B1D05F729728",
+    "interaction-mcda-weights.png": "CB226939D9D08E912947BA2AE2B724140766D37D547DAEB9B5216F80F0FD327F",
+    "interaction-report-download.png": "F76B2F34102DBF2390B8AF762A76911E41F2076F401AB74BBDCED022B6B54AF4",
+    "mobile-dark-data.png": "C56CBA0A5F3DD0C5030BF5B50B9E354519747C7B56832A8F81A5DBFB746BCD92",
+    "mobile-dark-executive.png": "0F07BF8673E26FBE128E262943C25E054C263AEFEADE300B36148738E5FAAA0E",
+    "mobile-dark-geospatial.png": "AF57D73C5E0DA42A84AC3BCF4E6C11277F2E2F0C89CA2327ED38D1F72423CF08",
+    "mobile-dark-manufacturing.png": "D5641A17F64454CFC3E75945CE1F093AEDD7663D8B527D6ED1071797112CD9C4",
+    "mobile-dark-network.png": "342FC269637B434503E55093540948D82B4C2E29484CFD58900FE419B659FB52",
+    "mobile-dark-reports.png": "054C0F2368F8A4173587B95F0037E7F4D7A764802C1E14EFD160DFF73B3F12F0",
+    "mobile-dark-statistics.png": "417F294648874F8F9A3FCFF82B1317CB2AF0D363085763F231A992DDB9A90A92",
+    "mobile-dark-strategy.png": "6FAF40C44924399F5973C0908681B77FDDCB418207E23F5C5C971B57E8FDDE57",
+    "mobile-light-data.png": "277E97D1E654DF872A7D5C2ACC7B7789DE1EAEE8FC2FDC245C7446F129F75585",
+    "mobile-light-executive.png": "15EB855B2D4EFF126804AF8B86218F7771329F9A5D02DBF173D1ABFBB91C037F",
+    "mobile-light-geospatial.png": "A7F2EA6A0F6FBFA2B67313BFDF21AFA9C88F6D3A3A5F0C95B7598B13FDB400D3",
+    "mobile-light-manufacturing.png": "C0F791584B3BF8738AC71E89DF69E5FA12EDE2F7A62DA475588AA0478FF2A535",
+    "mobile-light-network.png": "41255214C2F4F7238C36B681BA0874D145E1BA6848EC965DD1FC32AA76A6E98C",
+    "mobile-light-reports.png": "660A85F958FDFBB6058FEEA62680198B16DDB537D31906F62A068E2121C29B02",
+    "mobile-light-statistics.png": "CAC20682802FC11BC42AACA7852049214F30683165C55125D7D8C923B93749DF",
+    "mobile-light-strategy.png": "38978501E00B4819C3853FF0766BCC2CF5EBE87B29E4127AC57686F2FAB3BB57"
+  },
+  "source_commit": "e9c0f16265b771aa37957316964ea3961059113e"
+}
