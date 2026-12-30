@@ -1,0 +1,3 @@
+# INDUSTRIA IQ | Engineering case study
+
+An academic industrial intelligence and geospatial decision-support prototype, developed by H.T. Upetha Laksiluni. Demonstrates independent data modelling, evidence-led statistics, network metrics, spatial diagnostics, accessible analytical interfaces, local authentication, reproducibility and native BI/GIS integration. Design choice: missing terrain values remain unknown rather than invented. A separate synthetic demo illustrates the workflow without publishing coursework data. Local test evidence, performance samples and recovery receipt are separate from claims of production readiness or certification.
